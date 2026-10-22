@@ -14,7 +14,7 @@ Controls and options: [docs/PLAYING.md](docs/PLAYING.md).
 
 ## What works
 
-- The whole game at 60 fps
+- Runs at 60 fps
 - Up to 8x resolution, texture filtering and upscale, anti-aliasing
 - Sound and music
 - Saving with no memory card screens
