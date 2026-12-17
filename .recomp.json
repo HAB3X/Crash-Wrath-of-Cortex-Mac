@@ -1,0 +1,15 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Crash Bandicoot: The Wrath of Cortex",
+  "wikidata": "Q869511",
+  "project": "Crash Bandicoot: The Wrath of Cortex for Mac",
+  "system": "PS2",
+  "type": "recomp",
+  "status": "in-progress",
+  "targets": ["macOS"],
+  "approach": "Static recompilation of the PS2 game to native code on a shared PS2 runtime, not emulated.",
+  "original": {"region": "USA", "serial": "SLUS-20238", "revision": "1.01"},
+  "maintainers": [
+    {"name": "HAB3X", "link": "https://github.com/HAB3X"}
+  ]
+}
