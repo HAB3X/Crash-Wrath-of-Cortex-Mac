@@ -21,6 +21,9 @@
 | Settings | `options.txt`, `graphics.txt`, `bindings.txt` |
 | Disc path | `disc_image.txt` |
 
+Started by [RecompLauncher](https://recomplauncher.com), the game keeps these files in the launcher's folder for the game instead:
+`recompdata/Crash Bandicoot The Wrath of Cortex/`.
+
 Save in the Warp Room's save screen, or PC Settings › Extras › Save game. Load from the main menu.
 
 ## Controls

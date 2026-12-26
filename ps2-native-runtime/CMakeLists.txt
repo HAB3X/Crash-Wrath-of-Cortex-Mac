@@ -70,6 +70,14 @@ target_include_directories(ps2runtime PUBLIC runtime/include PRIVATE runtime/src
 target_link_libraries(ps2runtime PUBLIC ps2hw SDL3::SDL3)
 target_compile_options(ps2runtime PRIVATE -O2 -g -Wall -Wno-unused-function)
 
+# The settings folder's test (runtime/tests/settings/main.cpp): built when asked, `ninja ps2_settings_folder`
+add_executable(ps2_settings_folder EXCLUDE_FROM_ALL
+    runtime/tests/nogame.cpp
+    runtime/tests/settings/main.cpp
+)
+target_link_libraries(ps2_settings_folder PRIVATE ps2runtime)
+target_compile_options(ps2_settings_folder PRIVATE -O2 -g -Wall)
+
 # ps2_recompile(TARGET CONFIG file.toml DISC image EXECUTABLE name [FILES n])
 #
 # Copies the executable out of your disc image at build time, recompiles it to C in the build folder, and makes a library of

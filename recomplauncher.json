@@ -1,0 +1,36 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Crash Bandicoot: The Wrath of Cortex",
+  "repo": "HAB3X/Crash-Wrath-of-Cortex-Mac",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your disc image of Crash Bandicoot: The Wrath of Cortex (USA), serial SLUS-20238, version 1.01",
+      "help": "An .iso, or a .cue with its .bin. Other versions aren't supported yet.",
+      "role": "game",
+      "formats": [{ "type": "file", "extensions": ["iso", "bin", "cue", "img"] }],
+      "check": { "iso9660": "SLUS_202.38", "ids": ["SLUS-20238"] }
+    }
+  ],
+  "start": {
+    "program": ["Crash Bandicoot The Wrath of Cortex.app"],
+    "args": ["--disc", "{input:game}"],
+    "opens": "game"
+  },
+  "saves": [
+    "{data}/Crash Bandicoot The Wrath of Cortex/memcards",
+    "{data}/Crash Bandicoot The Wrath of Cortex/options.txt",
+    "{data}/Crash Bandicoot The Wrath of Cortex/bindings.txt",
+    "{data}/Crash Bandicoot The Wrath of Cortex/graphics.txt"
+  ],
+  "folders": {
+    "data": [{ "path": "{data}/Crash Bandicoot The Wrath of Cortex" }]
+  },
+  "actions": [
+    { "id": "data", "label": "Open Saves and Settings", "open": "data" }
+  ],
+  "system": {
+    "macos": { "version": "26", "graphics": { "opengl": "3.3" } }
+  }
+}

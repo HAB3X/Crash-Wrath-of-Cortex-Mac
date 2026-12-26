@@ -284,6 +284,10 @@ frames however fast the host draws and loads. The memory cards are folders, `por
 `~/Library/Application Support/PS2 Native Runtime/<executable>/memcards`): port 0's card is always in, port 1's when its folder
 exists. A save is the game's own directory of files, as on the card.
 
+RecompLauncher sets `RECOMPLAUNCHER_DATA`, the folder for everything a game writes. The settings folder (settings, saves, the
+disc's path) is then made in it instead of in `~/Library/Application Support`. `--settings` wins over it, and without it nothing
+changes. `ninja ps2_settings_folder` builds the test (`runtime/tests/settings/`), which needs no disc.
+
 ### The PC menus (`runtime/src/ui/`)
 
 The Crash Twinsanity native port's PC menus (its `ui/` there: the overlay, the options screen's look and logic, the prompts,
